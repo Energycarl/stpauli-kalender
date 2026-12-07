@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ St. Pauli – Heidenheim · Heim
 DTSTART:20261206T123000Z
 DTEND:20261206T143000Z
-DTSTAMP:20261203T071104Z
+DTSTAMP:20261207T191202Z
 UID:37325efd74f4@stpauli-tickets
 DESCRIPTION:Ticket-Infos: https://www.fcstpauli.com/news/ticket-infos-heim
  spiel-heidenheim-2627\n(automatisch erzeugt aus fcstpauli.com)
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:🎟️ Mitglieder-Vorverkauf: Heidenheim (Heim)
 DTSTART:20261112T140000Z
 DTEND:20261112T143000Z
-DTSTAMP:20261203T071104Z
+DTSTAMP:20261207T191202Z
 UID:4ae5ea667e17@stpauli-tickets
 DESCRIPTION:Spiel: St. Pauli – Heidenheim am Sun 06.12.2026 13:30\nInfos
  : https://www.fcstpauli.com/news/ticket-infos-heimspiel-heidenheim-2627
@@ -45,7 +45,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ St. Pauli – ? · Heim
 DTSTART:20261213T123000Z
 DTEND:20261213T143000Z
-DTSTAMP:20261203T071104Z
+DTSTAMP:20261207T191202Z
 UID:3afc7339754e@stpauli-tickets
 DESCRIPTION:Ticket-Infos: https://www.fcstpauli.com/news/ticket-infos-zum-
  spiel-beim-vfl-osnabrueck-2627\n(automatisch erzeugt aus fcstpauli.com)
@@ -59,7 +59,7 @@ BEGIN:VEVENT
 SUMMARY:🎟️ Mitglieder-Vorverkauf: ? (Heim)
 DTSTART:20261117T140000Z
 DTEND:20261117T143000Z
-DTSTAMP:20261203T071104Z
+DTSTAMP:20261207T191202Z
 UID:9a45bc490e0f@stpauli-tickets
 DESCRIPTION:Spiel: St. Pauli – ? am Sun 13.12.2026 13:30\nInfos: https:/
  /www.fcstpauli.com/news/ticket-infos-zum-spiel-beim-vfl-osnabrueck-2627
@@ -78,7 +78,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ St. Pauli – Hertha BSC · Heim
 DTSTART:20261219T120000Z
 DTEND:20261219T140000Z
-DTSTAMP:20261203T071104Z
+DTSTAMP:20261207T191202Z
 UID:7f55564499ee@stpauli-tickets
 DESCRIPTION:Ticket-Infos: https://www.fcstpauli.com/news/ticket-infos-heim
  spiel-hertha-bsc-2627\n(automatisch erzeugt aus fcstpauli.com)
@@ -92,7 +92,7 @@ BEGIN:VEVENT
 SUMMARY:🎟️ Mitglieder-Vorverkauf: Hertha BSC (Heim)
 DTSTART:20261119T140000Z
 DTEND:20261119T143000Z
-DTSTAMP:20261203T071104Z
+DTSTAMP:20261207T191202Z
 UID:aa692af0cb99@stpauli-tickets
 DESCRIPTION:Spiel: St. Pauli – Hertha BSC am Sat 19.12.2026 13:00\nInfos
  : https://www.fcstpauli.com/news/ticket-infos-heimspiel-hertha-bsc-2627
@@ -111,7 +111,7 @@ BEGIN:VEVENT
 SUMMARY:⚽ St. Pauli – FC Luzern · Heim (Test)
 DTSTART:20270109T143000Z
 DTEND:20270109T163000Z
-DTSTAMP:20261203T071104Z
+DTSTAMP:20261207T191202Z
 UID:33ca27be0c8c@stpauli-tickets
 DESCRIPTION:Wettbewerb/Art: Testspiel\nTicket-Infos: https://www.fcstpauli
  .com/news/ticket-infos-testspiel-gegen-fc-luzern-2627\n(automatisch erzeug
@@ -123,37 +123,37 @@ TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:⚽ St. Pauli – ? · Heim
+SUMMARY:⚽ St. Pauli – Braunschweig · Heim
 DTSTART:20270116T120000Z
 DTEND:20270116T140000Z
-DTSTAMP:20261203T071104Z
-UID:a229e2f00b19@stpauli-tickets
+DTSTAMP:20261207T191202Z
+UID:ee63a6667d86@stpauli-tickets
 DESCRIPTION:Ticket-Infos: https://www.fcstpauli.com/news/ticket-infos-ausw
  aertsspiel-eintracht-braunschweig-2627\n(automatisch erzeugt aus fcstpauli
  .com)
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Heute: St. Pauli – ?
+DESCRIPTION:Heute: St. Pauli – Braunschweig
 TRIGGER:-PT4H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:🎟️ Mitglieder-Vorverkauf: ? (Heim)
+SUMMARY:🎟️ Mitglieder-Vorverkauf: Braunschweig (Heim)
 DTSTART:20261208T140000Z
 DTEND:20261208T143000Z
-DTSTAMP:20261203T071104Z
-UID:c286bd5ac0bd@stpauli-tickets
-DESCRIPTION:Spiel: St. Pauli – ? am Sat 16.01.2027 13:00\nInfos: https:/
- /www.fcstpauli.com/news/ticket-infos-auswaertsspiel-eintracht-braunschweig
- -2627
+DTSTAMP:20261207T191202Z
+UID:a541dcce8451@stpauli-tickets
+DESCRIPTION:Spiel: St. Pauli – Braunschweig am Sat 16.01.2027 13:00\nInf
+ os: https://www.fcstpauli.com/news/ticket-infos-auswaertsspiel-eintracht-b
+ raunschweig-2627
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🎟️ Mitglieder-Vorverkauf: ? (Heim)
+DESCRIPTION:🎟️ Mitglieder-Vorverkauf: Braunschweig (Heim)
 TRIGGER:-PT15M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🎟️ Mitglieder-Vorverkauf: ? (Heim)
+DESCRIPTION:🎟️ Mitglieder-Vorverkauf: Braunschweig (Heim)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
